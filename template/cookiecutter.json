@@ -1,14 +1,15 @@
 {
   "directory_name": "seminar",
   "file_name": "seminar",
-  "title": "Programming Biology: Building Foundation Model and AI Co-scientists for Accelerating End-to-End R&D",
-  "abstract": "Modern biology is becoming an information-rich, programmable discipline, but translating data into actionable hypotheses and physical experiments remains slow and expensive. We bring together three complementary advances to move from molecules to machines: a generalist RNA foundation model (RNAGenesis), a large‑language‑model agent for gene editing (CRISPR‑GPT) and a multimodal AI‑XR co‑scientist (LabOS). RNAGenesis combines a BERT‑style encoder, query‑based latent compression and diffusion‑guided decoding to unify sequence representation and de novo design, enabling generation of highly functional aptamers and gene-editing RNAs. For end-to-end workflows, LabOS AI-XR co-scientist connects computational design with physical experimentation. A multi‑agent system performs planning, coding and critique, while an extended‑reality interface allows AI to see what scientists see and provide context‑aware guidance. Multi-modal AI captures spatiotemporal lab workflows and enables human-AI-robotics collaboration. Across applications—from cancer immunotherapy target discovery to cell engineering—LabOS turns the laboratory into an intelligent, collaborative environment where human and machine discovery evolve together.",
+  "title": "",
+  "abstract": "",
+  "note": "<strong>Winter break:</strong> there is no seminar in January. We will be back in February 2027!",
   "present": 
       {
-        "speaker": "Le Cong",
-        "date": "2 December 2026",
-        "link": "https://clbiology.com/",
-        "institute": "Stanford University"
+        "speaker": "",
+        "date": "",
+        "link": "",
+        "institute": ""
       },
   "upcoming": {
     "details": [
@@ -16,6 +17,12 @@
   },
   "past": {
     "details": [  
+      {
+        "speaker": "Le Cong",
+        "date": "2 December 2026",
+        "link": "https://clbiology.com/",
+        "institute": "Stanford University"
+      },
       {
         "speaker": "Wengong Jin",
         "date": "4 November 2026",
